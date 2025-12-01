@@ -35,7 +35,9 @@ The partitioning of precipitation as rain and snowfall deviated from those descr
 
 # Comparison with WebWIMP
 
-Water balance estimates from this code are similar to results from WebWIMP, but they may not match exactly because the methodology and code underlying WebWIMP is not publicly available.
+Water balance estimates from this code are similar to results from WebWIMP, but they may not match exactly because the methodology and code underlying WebWIMP is not publicly available. As a quick check, I plotted "DIFF" estimates (i.e., liquid precipitation + snowmelt - potential evapotranspiration) from WebWIMP and from this code for 7 locations across the US.
+
+![alt text](comparison.png)
 
 
 
