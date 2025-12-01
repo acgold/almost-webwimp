@@ -1,6 +1,6 @@
 # Thornthwaite-Mather Water Balance
 
-This repository is an implementation of a Thornthwaite-Mather water balance model that aims to reconstruct the outputs from the Web-based, Water-Budget, Interactive, Modeling Program ([WebWIMP](http://cyclops.deos.udel.edu/wimp/public_html/index.html)) using open and reproducible methods. 
+This repository is a rough implementation of a Thornthwaite-Mather water balance model that aims to reconstruct the outputs from the Web-based, Water-Budget, Interactive, Modeling Program ([WebWIMP](http://cyclops.deos.udel.edu/wimp/public_html/index.html)) using open and reproducible methods. 
 
 > **Note:** This project is not affiliated with or endorsed by the creators of
 WebWIMP. All code is original.
